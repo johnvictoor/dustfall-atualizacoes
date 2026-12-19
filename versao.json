@@ -1,10 +1,16 @@
 {
- "versao": "1.4.2",
+ "versao": "1.5.0",
  "motor": "4.5",
- "arquivo": "dustfall-1.4.2.pck",
- "tamanho": 8447228,
- "sha256": "f55c2a3986e909098968886ea36425646eebafb914753892d82361f59da9f14c",
+ "arquivo": "dustfall-1.5.0.pck",
+ "tamanho": 8460308,
+ "sha256": "19850b5ede4c7e26cd35ee41568878f48f85a83092009786064cc49edfe88d40",
  "novidades": [
-  "Quem corta, minera, colhe, caça ou vasculha enche primeiro o inventário, e só vai ao armazém quando está cheio ou acabou"
+  "Interface nova, em metal e ferrugem como a logo",
+  "Barra de baixo por assuntos: Agir, Refúgio, Mundo e Jogo",
+  "Selecionar agora fica dentro de Ordens, e as ordens estão agrupadas",
+  "Recursos separados por uso, avisos e primeiros passos na mesma coluna",
+  "O botão aceso mostra o que está aberto",
+  "Menu e Opções arrumados por assunto",
+  "Guardar itens passou para a tecla 6"
  ]
 }
