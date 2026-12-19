@@ -1,16 +1,16 @@
 {
- "versao": "1.5.0",
+ "versao": "1.6.0",
  "motor": "4.5",
- "arquivo": "dustfall-1.5.0.pck",
- "tamanho": 8460308,
- "sha256": "19850b5ede4c7e26cd35ee41568878f48f85a83092009786064cc49edfe88d40",
+ "arquivo": "dustfall-1.6.0.pck",
+ "tamanho": 8847068,
+ "sha256": "fbba46c3a071d2288128cdecf6c56ffd0e11faadd3e0910e5998fd82bc3150bc",
  "novidades": [
-  "Interface nova, em metal e ferrugem como a logo",
-  "Barra de baixo por assuntos: Agir, Refúgio, Mundo e Jogo",
-  "Selecionar agora fica dentro de Ordens, e as ordens estão agrupadas",
-  "Recursos separados por uso, avisos e primeiros passos na mesma coluna",
-  "O botão aceso mostra o que está aberto",
-  "Menu e Opções arrumados por assunto",
-  "Guardar itens passou para a tecla 6"
+  "Painel de ferrugem e musgo no jogo todo e no menu inicial",
+  "Relógio com anel das horas, pessoas em placas e rádio para as conversas",
+  "Avisos e últimas notas num terminal, que fica vermelho em perigo",
+  "Ponteiros de energia e água, e uma luz para cada rede",
+  "Mapa mais trabalhado, numa mesa de metal",
+  "As mesmas opções do menu inicial dentro do jogo, com controles, novidades e créditos",
+  "Trocar para a família anterior já não perde a família de agora"
  ]
 }
