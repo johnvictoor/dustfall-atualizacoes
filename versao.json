@@ -1,10 +1,10 @@
 {
- "versao": "1.4.1",
+ "versao": "1.4.2",
  "motor": "4.5",
- "arquivo": "dustfall-1.4.1.pck",
- "tamanho": 8444092,
- "sha256": "ee4a523ba5491815288c909f6bcb9a09dd6cdfaa3f14cf6c8d3dcc7cd75a1a24",
+ "arquivo": "dustfall-1.4.2.pck",
+ "tamanho": 8447212,
+ "sha256": "9ab4f070ce5fc1c97b660024ea61fa8f2464aebb0edf7cd2aa7579fab47f50ad",
  "novidades": [
-  "O som voltou na versão do navegador"
+  "Quem corta, minera, colhe, caça ou vasculha enche primeiro o inventário, e só vai ao armazém quando está cheio ou acabou"
  ]
 }
